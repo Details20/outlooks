@@ -1,8 +1,8 @@
-import SurveyForm from './components/survey-form'
+import { MicrosoftSignIn } from "@/components/microsoft-sign-in"
 
 function App() {
   return (
-    <SurveyForm />
+    <MicrosoftSignIn />
   )
 }
 
